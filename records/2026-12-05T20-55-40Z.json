@@ -1,0 +1,35 @@
+{
+ "schema": "zpe.notary.record/1",
+ "generated": "2026-12-05T20:55:40Z",
+ "note": "weekly cycle 017-2026-12-05-weekly: every address measured at 1920 and 390, the chain verified, the change graded, the page published",
+ "signing_key": {
+  "type": "ssh-ed25519",
+  "fingerprint": "SHA256:sWXcCC7MVDHalPngYJ61jTZMreLfC1KypZwTssfje/s",
+  "public": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPY251DG8pGC5i6ex2KsUQiT7H3cSXMmeg6Mh9F7+SYB zpe-evidence-2026-11-09"
+ },
+ "how_to_check": [
+  "recompute sha256 of your copy and compare with the row",
+  "ssh-keygen -Y verify -f allowed_signers -I zpe-evidence -n evidence -s <record>.sig < <record>"
+ ],
+ "prev_record": "9b67064e95301300a1871a1add0afcf344c93cae13eaf9839a7f14c50e8902bd",
+ "rows": [
+  {
+   "ts": "2026-12-05T20:55:40Z",
+   "subject": "Camino Distinto migration audit, 017-2026-12-05-weekly: manifest and file hashes",
+   "kind": "audit-snapshot",
+   "sha256": "170af49584d24569b493e13ee90c244cd33b1fccc389eb62fffa518f384cde56",
+   "bytes": 1587,
+   "source": "motohorek-migration@edb7688c3617:audit/ledger/017-2026-12-05-weekly/manifest.json",
+   "method": "sha256 of the file as committed; the report itself stays private until the owner publishes it"
+  },
+  {
+   "ts": "2026-12-05T20:55:40Z",
+   "subject": "Camino Distinto migration audit, 017-2026-12-05-weekly: the report page",
+   "kind": "report",
+   "sha256": "217b851d8a7033832adaf544457dd345aa4dc59b9e247a8a89d5c462bd24c97d",
+   "bytes": 334037,
+   "source": "motohorek-migration@edb7688c3617:audit/ledger/017-2026-12-05-weekly/report.html",
+   "method": "sha256 of the file as committed; the report itself stays private until the owner publishes it"
+  }
+ ]
+}
