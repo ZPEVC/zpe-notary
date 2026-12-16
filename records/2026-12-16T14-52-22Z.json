@@ -1,0 +1,31 @@
+{
+ "schema": "zpe.notary.record/1",
+ "generated": "2026-12-16T14:52:22Z",
+ "note": "page a73a9a91b2aab634688bbb777ed27955036fc307e7977cdcdb284ba5ba45b012 at ee39594",
+ "signing_key": {
+  "type": "ssh-ed25519",
+  "fingerprint": "SHA256:sWXcCC7MVDHalPngYJ61jTZMreLfC1KypZwTssfje/s",
+  "public": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPY251DG8pGC5i6ex2KsUQiT7H3cSXMmeg6Mh9F7+SYB zpe-evidence-2026-11-09"
+ },
+ "how_to_check": [
+  "recompute sha256 of your copy and compare with the row",
+  "ssh-keygen -Y verify -f allowed_signers -I zpe-evidence -n evidence -s <record>.sig < <record>"
+ ],
+ "prev_record": "aec70d278439468b9dc95a2ac1088662bd20cdbb54ac89d3b9c0a4694558ef9a",
+ "rows": [
+  {
+   "ts": "2026-12-16T14:52:22Z",
+   "subject": "page a73a9a91b2aab634688bbb777ed27955036fc307e7977cdcdb284ba5ba45b012 at ee39594",
+   "kind": "page",
+   "sha256": "a73a9a91b2aab634688bbb777ed27955036fc307e7977cdcdb284ba5ba45b012",
+   "bytes": 130566,
+   "source": "portfolio@ee39594:mockup/public/index.html",
+   "method": "sha256 of the page as committed and served; the proof names the same hash"
+  }
+ ],
+ "chain_note": [
+  "2 break(s) already in the chain when this record was filed",
+  "2026-11-13T15-16-38Z.json: prev_record 936d0570abe1 does not name a608b7b55b38",
+  "2026-11-14T14-10-42Z.json: prev_record 0038ed6f10d1 does not name 0fca19c9616b"
+ ]
+}
