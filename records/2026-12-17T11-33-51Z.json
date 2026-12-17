@@ -1,0 +1,31 @@
+{
+ "schema": "zpe.notary.record/1",
+ "generated": "2026-12-17T11:33:51Z",
+ "note": "page 9c7c67f6ddc8a508c9cf6e5efe7c7e2ff9b0c8259ff1c481170d512f87ef23af at eb81b9e",
+ "signing_key": {
+  "type": "ssh-ed25519",
+  "fingerprint": "SHA256:sWXcCC7MVDHalPngYJ61jTZMreLfC1KypZwTssfje/s",
+  "public": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPY251DG8pGC5i6ex2KsUQiT7H3cSXMmeg6Mh9F7+SYB zpe-evidence-2026-11-09"
+ },
+ "how_to_check": [
+  "recompute sha256 of your copy and compare with the row",
+  "ssh-keygen -Y verify -f allowed_signers -I zpe-evidence -n evidence -s <record>.sig < <record>"
+ ],
+ "prev_record": "a56fc8b5a986b8926dfabec651284f40384ac688616596387d08b1cd02c43d13",
+ "rows": [
+  {
+   "ts": "2026-12-17T11:33:51Z",
+   "subject": "page 9c7c67f6ddc8a508c9cf6e5efe7c7e2ff9b0c8259ff1c481170d512f87ef23af at eb81b9e",
+   "kind": "page",
+   "sha256": "9c7c67f6ddc8a508c9cf6e5efe7c7e2ff9b0c8259ff1c481170d512f87ef23af",
+   "bytes": 166899,
+   "source": "portfolio@eb81b9e:mockup/public/index.html",
+   "method": "sha256 of the page as committed and served; the proof names the same hash"
+  }
+ ],
+ "chain_note": [
+  "2 break(s) already in the chain when this record was filed",
+  "2026-11-13T15-16-38Z.json: prev_record 936d0570abe1 does not name a608b7b55b38",
+  "2026-11-14T14-10-42Z.json: prev_record 0038ed6f10d1 does not name 0fca19c9616b"
+ ]
+}
