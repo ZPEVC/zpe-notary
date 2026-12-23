@@ -351,6 +351,12 @@
    "record_sha256": "1bdb60c4a4e2edba1468f027e97870e5040156a594bdd57bb494a4c403e6833c",
    "generated": "2026-12-19T21:24:48Z",
    "rows": 2
+  },
+  {
+   "record": "records/2026-12-23T14-15-18Z.json",
+   "record_sha256": "5ef07fe2c0821bd500d08e32b4ac6a73c446772838c8462fc1f70e3f90922044",
+   "generated": "2026-12-23T14:15:18Z",
+   "rows": 2
   }
  ]
 }
